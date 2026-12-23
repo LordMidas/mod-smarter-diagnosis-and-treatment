@@ -185,6 +185,10 @@ namespace ModSmarterDiagnosisAndTreatment
 
         private static void Dress(Entity patientEntity, BehaviorPatient patient)
         {
+            // Vanilla switches the state of a new event patient before giving them a condition, which the dress level needs.
+            if (patient.m_state.m_medicalCondition == null)
+                return;
+
             AnimModelComponent model = patientEntity.GetComponent<AnimModelComponent>();
             DressLevel dressed = patient.GetTreatedSymptomDressLevel();
             if (model.m_state.m_dressLevel == dressed)
@@ -362,18 +366,19 @@ namespace ModSmarterDiagnosisAndTreatment
 
         public static void Postfix(BehaviorPatient __instance, PatientState state, PatientState __state)
         {
+            // Only a patient coming from the doctor can still be undressed by this feature. Everyone else keeps what
+            // vanilla gave them, e.g. a discharged inpatient, who leaves without the chest or abdomen bandage.
+            if (!IsWithDoctor(__state) || IsWithDoctor(state))
+                return;
+
             switch (state)
             {
                 // Admitted to hospitalization straight from the doctor's office.
                 case PatientState.OverriddenByHospitalization:
-                    if (__state == PatientState.GoingToDoctor || __state == PatientState.BeingExamined || __state == PatientState.BeingTreated)
-                        KeepUndressed.OnHospitalizedFromDoctor(__instance.m_entity);
+                    KeepUndressed.OnHospitalizedFromDoctor(__instance.m_entity);
                     return;
 
-                // With the doctor, or owned by systems that set the clothing themselves.
-                case PatientState.GoingToDoctor:
-                case PatientState.BeingExamined:
-                case PatientState.BeingTreated:
+                // Owned by systems that set the clothing themselves.
                 case PatientState.GoingToCollapse:
                 case PatientState.Collapsing:
                 case PatientState.Dead:
@@ -381,6 +386,11 @@ namespace ModSmarterDiagnosisAndTreatment
             }
 
             KeepUndressed.Restore(__instance.m_entity);
+        }
+
+        private static bool IsWithDoctor(PatientState state)
+        {
+            return state == PatientState.GoingToDoctor || state == PatientState.BeingExamined || state == PatientState.BeingTreated;
         }
     }
 }

@@ -2,6 +2,12 @@
 
 Newest version first.
 
+## Unreleased
+
+### Fixes
+- **Accidents and disasters work again** with the Traumatology DLC. Creating an event's ambulance patients failed, so accidents brought no patients, disasters never completed, their time ran into negatives and no other event could start.
+- Patients discharged from hospital after a chest or abdomen injury no longer leave with their bandage back on.
+
 ## 1.0.2
 
 ### Fixes

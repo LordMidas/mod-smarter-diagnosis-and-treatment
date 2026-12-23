@@ -43,6 +43,7 @@ Mechanics are in the patch map; this is what each helper is for and what it stor
 - Stateless (derive everything from saved vanilla state): `WrongDiagnosis`, `FastTrack`, `TreatmentBundling`, `ExamBundling`, `KeepUndressed`, `NurseExams`.
 
 ## Pitfalls
+- `BehaviorPatient.SwitchState` also runs on patients under construction: `CreateCharacterPatient` for event patients calls it before `SetMedicalCondition`, so `m_medicalCondition` can be null there. An exception at that point leaves the event stuck in the save.
 - Patient-dependent tooltip text must use `PatientPanelContext.CurrentPatient`, which is null outside patient-card panels. Do not use a "last seen patient" static.
 - `HospitalizationComponent_TryToStartScheduledTreatment` is shared by treatment bundling (`GroupHospitalQueue`, always first) and critical treatment; keep that order when changing either feature.
 - Code that reads an exam script's performer must not assume `m_procedureScene.Doctor` (null in nurse scenes); `ExamBundling.GetPerformer` handles both.
