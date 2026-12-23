@@ -1,0 +1,11 @@
+<Database>
+    <!-- Shown after loading a hospital whose wards lack the equipment ModRoomTypes.xml requires (WardEquipmentWarning.cs) -->
+    <GameDBNotification ID="MOD_LMSDT_NOTIF_WARD_EQUIPMENT">
+        <TextLocID>MOD_LMSDT_NOTIF_WARD_EQUIPMENT_TEXT</TextLocID>
+        <DefaultMessageLevel>POPUP</DefaultMessageLevel>
+        <PopupButtonActionA>POPUP_HIDDEN_BUTTON</PopupButtonActionA>
+        <PopupButtonActionB>POPUP_HIDDEN_BUTTON</PopupButtonActionB>
+        <PopupButtonActionC>POPUP_OK</PopupButtonActionC>
+        <DefaultColorRef>NOTIF_COLOR_YELLOW</DefaultColorRef>
+    </GameDBNotification>
+</Database>

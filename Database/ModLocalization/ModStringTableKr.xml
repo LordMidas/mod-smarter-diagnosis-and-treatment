@@ -104,6 +104,14 @@
         <LocID>MOD_LMSDT_ICU_MOVED_WARD</LocID>
         <Text>병동으로 이동함: {0}</Text>
       </GameDBLocalizedString>
+      <GameDBLocalizedString>
+        <LocID>MOD_LMSDT_NOTIF_WARD_EQUIPMENT</LocID>
+        <Text>병동에 장비가 부족합니다</Text>
+      </GameDBLocalizedString>
+      <GameDBLocalizedString>
+        <LocID>MOD_LMSDT_NOTIF_WARD_EQUIPMENT_TEXT</LocID>
+        <Text>Smarter Diagnosis and Treatment는 병동에 더 많은 장비를 요구합니다. 추가하기 전까지 아래 병동은 고장 난 것으로 간주됩니다. 새 입원 환자를 받지 않으며, 현재 환자는 옮겨지거나 다른 병원으로 보내집니다.\n\n부족: {1}\n\n{2}\n\n먼저 장비를 추가할 수 있도록 게임은 일시 정지 상태로 유지됩니다.</Text>
+      </GameDBLocalizedString>
     </LocalizedStrings>
   </GameDBStringTable>
 </Database>

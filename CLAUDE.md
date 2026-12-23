@@ -16,6 +16,7 @@ Project Hospital mod (Harmony 2, net35, Harmony ID `com.github.lordmidas.mod-sma
 - **Full overrides** (re-diff against vanilla after game updates):
   - `Database/ModExaminations.xml`: `EXM_EVALUATION` (Priority 45) and `EXM_DIFFERENTIAL_DIAGNOSIS` (Priority 31, just above the observation threshold of 30), vs `Database/Procedures/Examinations.xml`.
   - `Database/ModRoomTypes.xml`: `ROOM_TYPE_INPATIENT_WARD` and `ROOM_TYPE_HIGH_PRIORITY_INPATIENT_WARD` (exam tags plus the equipment those exams need), so basic exams happen in the ward instead of the patient going to the diagnostic unit; vs `Database/RoomTypes.xml`.
+- `Database/ModNotifications.xml`: the load warning for wards without the required equipment (`WardEquipmentWarning.cs`). When the equipment in `ModRoomTypes.xml` changes, update the tag list there.
 - `Prefabs/lmsdt_*.xml`: replacement layouts of the built-in ward prefabs, with the equipment the ward room types require (`WardPrefabs.cs`). The base-game ones may only use base-game objects (no DLC `_X` variants); the `hdu_trm` ones are used only with Traumatology. Save them in the vanilla prefab's orientation and size (a mismatch keeps vanilla). Re-check against the vanilla prefabs after game updates.
 - `CSharpSource/NurseExamScripts/Lmsdt*.cs`: ports of `ProcedureScriptExaminationGeneral` / `GeneralEquipment` / `UrineAnalysis` (re-diff after game updates).
 - `tools/ConfigStubs.cs`: stubs for the config regenerator (not compiled into the mod).

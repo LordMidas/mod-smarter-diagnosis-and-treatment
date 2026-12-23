@@ -104,6 +104,14 @@
         <LocID>MOD_LMSDT_ICU_MOVED_WARD</LocID>
         <Text>Flyttad till vårdavdelning: {0}</Text>
       </GameDBLocalizedString>
+      <GameDBLocalizedString>
+        <LocID>MOD_LMSDT_NOTIF_WARD_EQUIPMENT</LocID>
+        <Text>Vårdavdelningar saknar utrustning</Text>
+      </GameDBLocalizedString>
+      <GameDBLocalizedString>
+        <LocID>MOD_LMSDT_NOTIF_WARD_EQUIPMENT_TEXT</LocID>
+        <Text>Smarter Diagnosis and Treatment kräver mer utrustning på vårdavdelningar. Tills du lägger till den räknas dessa avdelningar som trasiga: inga nya patienter läggs in, och de nuvarande flyttas eller skickas iväg.\n\nSaknas: {1}\n\n{2}\n\nSpelet förblir pausat så att du kan lägga till den först.</Text>
+      </GameDBLocalizedString>
     </LocalizedStrings>
   </GameDBStringTable>
 </Database>

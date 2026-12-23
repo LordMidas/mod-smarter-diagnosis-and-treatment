@@ -9,6 +9,9 @@ Newest version first.
 - Saves with such a stuck event are repaired when they are loaded: the event is removed and new ones can start. If you have already uninstalled the mod, load and save the game once with this version.
 - Patients discharged from hospital after a chest or abdomen injury no longer leave with their bandage back on.
 
+### Wards
+- **Warning for wards without the required equipment.** Wards built before installing the mod lack the equipment cabinet, CRP scanner or hand sanitizer it requires. Their department takes no inpatients, and current ones are moved or sent away. Loading such a hospital now shows a popup that lists these wards, and the game stays paused so you can add the items first. The popup can be turned off in the game's notification options.
+
 ## 1.0.2
 
 ### Fixes

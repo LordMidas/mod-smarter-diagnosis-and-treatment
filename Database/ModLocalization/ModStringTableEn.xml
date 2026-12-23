@@ -107,6 +107,14 @@
         <LocID>MOD_LMSDT_ICU_MOVED_WARD</LocID>
         <Text>Moved to ward: {0}</Text>
       </GameDBLocalizedString>
+      <GameDBLocalizedString>
+        <LocID>MOD_LMSDT_NOTIF_WARD_EQUIPMENT</LocID>
+        <Text>Wards are missing equipment</Text>
+      </GameDBLocalizedString>
+      <GameDBLocalizedString>
+        <LocID>MOD_LMSDT_NOTIF_WARD_EQUIPMENT_TEXT</LocID>
+        <Text>Smarter Diagnosis and Treatment requires more equipment in wards. Until you add it, these wards count as broken: no new inpatients, and the current ones are moved or sent away.\n\nMissing: {1}\n\n{2}\n\nThe game stays paused so you can add it first.</Text>
+      </GameDBLocalizedString>
     </LocalizedStrings>
   </GameDBStringTable>
 </Database>

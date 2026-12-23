@@ -104,6 +104,14 @@
         <LocID>MOD_LMSDT_ICU_MOVED_WARD</LocID>
         <Text>Przeniesiono na oddział: {0}</Text>
       </GameDBLocalizedString>
+      <GameDBLocalizedString>
+        <LocID>MOD_LMSDT_NOTIF_WARD_EQUIPMENT</LocID>
+        <Text>Na oddziałach brakuje wyposażenia</Text>
+      </GameDBLocalizedString>
+      <GameDBLocalizedString>
+        <LocID>MOD_LMSDT_NOTIF_WARD_EQUIPMENT_TEXT</LocID>
+        <Text>Smarter Diagnosis and Treatment wymaga więcej wyposażenia na oddziałach. Dopóki go nie dodasz, te oddziały są uznawane za niesprawne: nie przyjmują nowych pacjentów, a obecni zostaną przeniesieni lub odesłani.\n\nBrakuje: {1}\n\n{2}\n\nGra pozostaje wstrzymana, aby najpierw można było je dodać.</Text>
+      </GameDBLocalizedString>
     </LocalizedStrings>
   </GameDBStringTable>
 </Database>

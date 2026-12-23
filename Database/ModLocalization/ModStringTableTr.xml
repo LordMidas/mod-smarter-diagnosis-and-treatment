@@ -104,6 +104,14 @@
         <LocID>MOD_LMSDT_ICU_MOVED_WARD</LocID>
         <Text>Servise taşındı: {0}</Text>
       </GameDBLocalizedString>
+      <GameDBLocalizedString>
+        <LocID>MOD_LMSDT_NOTIF_WARD_EQUIPMENT</LocID>
+        <Text>Servislerde ekipman eksik</Text>
+      </GameDBLocalizedString>
+      <GameDBLocalizedString>
+        <LocID>MOD_LMSDT_NOTIF_WARD_EQUIPMENT_TEXT</LocID>
+        <Text>Smarter Diagnosis and Treatment servislerde daha fazla ekipman gerektirir. Ekleyene kadar bu servisler bozuk sayılır: yeni yatan hasta kabul etmezler, mevcut hastalar ise taşınır veya başka hastaneye gönderilir.\n\nEksik: {1}\n\n{2}\n\nÖnce ekleyebilmeniz için oyun duraklatılmış kalır.</Text>
+      </GameDBLocalizedString>
     </LocalizedStrings>
   </GameDBStringTable>
 </Database>

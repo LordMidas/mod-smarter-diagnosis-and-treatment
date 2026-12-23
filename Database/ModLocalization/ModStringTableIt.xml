@@ -104,6 +104,14 @@
         <LocID>MOD_LMSDT_ICU_MOVED_WARD</LocID>
         <Text>Trasferito in degenza: {0}</Text>
       </GameDBLocalizedString>
+      <GameDBLocalizedString>
+        <LocID>MOD_LMSDT_NOTIF_WARD_EQUIPMENT</LocID>
+        <Text>Attrezzatura mancante nei reparti</Text>
+      </GameDBLocalizedString>
+      <GameDBLocalizedString>
+        <LocID>MOD_LMSDT_NOTIF_WARD_EQUIPMENT_TEXT</LocID>
+        <Text>Smarter Diagnosis and Treatment richiede più attrezzatura nei reparti di degenza. Finché non la aggiungi, questi reparti sono considerati guasti: non accettano nuovi pazienti e quelli attuali vengono trasferiti o mandati via.\n\nManca: {1}\n\n{2}\n\nIl gioco resta in pausa per permetterti di aggiungerla prima.</Text>
+      </GameDBLocalizedString>
     </LocalizedStrings>
   </GameDBStringTable>
 </Database>

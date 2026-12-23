@@ -104,6 +104,14 @@
         <LocID>MOD_LMSDT_ICU_MOVED_WARD</LocID>
         <Text>Transferido para enfermaria: {0}</Text>
       </GameDBLocalizedString>
+      <GameDBLocalizedString>
+        <LocID>MOD_LMSDT_NOTIF_WARD_EQUIPMENT</LocID>
+        <Text>Faltam equipamentos nas enfermarias</Text>
+      </GameDBLocalizedString>
+      <GameDBLocalizedString>
+        <LocID>MOD_LMSDT_NOTIF_WARD_EQUIPMENT_TEXT</LocID>
+        <Text>Smarter Diagnosis and Treatment exige mais equipamentos nas enfermarias. Até você adicioná-los, estas enfermarias são consideradas com defeito: não aceitam novos pacientes, e os atuais são transferidos ou mandados embora.\n\nFalta: {1}\n\n{2}\n\nO jogo continua pausado para que você possa adicioná-los antes.</Text>
+      </GameDBLocalizedString>
     </LocalizedStrings>
   </GameDBStringTable>
 </Database>

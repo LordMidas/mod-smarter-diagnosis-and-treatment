@@ -104,6 +104,14 @@
         <LocID>MOD_LMSDT_ICU_MOVED_WARD</LocID>
         <Text>Transféré en chambre : {0}</Text>
       </GameDBLocalizedString>
+      <GameDBLocalizedString>
+        <LocID>MOD_LMSDT_NOTIF_WARD_EQUIPMENT</LocID>
+        <Text>Équipement manquant dans les services</Text>
+      </GameDBLocalizedString>
+      <GameDBLocalizedString>
+        <LocID>MOD_LMSDT_NOTIF_WARD_EQUIPMENT_TEXT</LocID>
+        <Text>Smarter Diagnosis and Treatment exige plus d'équipement dans les chambres. Tant qu'il n'est pas ajouté, ces chambres sont considérées comme hors service : aucun nouveau patient n'y est admis et les patients actuels sont transférés ou renvoyés.\n\nManquant : {1}\n\n{2}\n\nLe jeu reste en pause pour vous laisser l'ajouter d'abord.</Text>
+      </GameDBLocalizedString>
     </LocalizedStrings>
   </GameDBStringTable>
 </Database>

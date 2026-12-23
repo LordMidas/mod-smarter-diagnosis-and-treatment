@@ -104,6 +104,14 @@
         <LocID>MOD_LMSDT_ICU_MOVED_WARD</LocID>
         <Text>Áthelyezve kórterembe: {0}</Text>
       </GameDBLocalizedString>
+      <GameDBLocalizedString>
+        <LocID>MOD_LMSDT_NOTIF_WARD_EQUIPMENT</LocID>
+        <Text>Hiányzó felszerelés a kórtermekben</Text>
+      </GameDBLocalizedString>
+      <GameDBLocalizedString>
+        <LocID>MOD_LMSDT_NOTIF_WARD_EQUIPMENT_TEXT</LocID>
+        <Text>A Smarter Diagnosis and Treatment több felszerelést igényel a kórtermekben. Amíg nem pótolod, ezek a kórtermek hibásnak számítanak: nem fogadnak új betegeket, a jelenlegieket pedig áthelyezik vagy elküldik.\n\nHiányzik: {1}\n\n{2}\n\nA játék szünetel, hogy előbb pótolhasd.</Text>
+      </GameDBLocalizedString>
     </LocalizedStrings>
   </GameDBStringTable>
 </Database>

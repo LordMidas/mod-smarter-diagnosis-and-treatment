@@ -104,6 +104,14 @@
         <LocID>MOD_LMSDT_ICU_MOVED_WARD</LocID>
         <Text>Verplaatst naar verpleegafdeling: {0}</Text>
       </GameDBLocalizedString>
+      <GameDBLocalizedString>
+        <LocID>MOD_LMSDT_NOTIF_WARD_EQUIPMENT</LocID>
+        <Text>Verpleegafdelingen missen apparatuur</Text>
+      </GameDBLocalizedString>
+      <GameDBLocalizedString>
+        <LocID>MOD_LMSDT_NOTIF_WARD_EQUIPMENT_TEXT</LocID>
+        <Text>Smarter Diagnosis and Treatment vereist meer apparatuur op verpleegafdelingen. Totdat je die toevoegt, gelden deze afdelingen als defect: er worden geen nieuwe patiënten opgenomen en de huidige worden verplaatst of weggestuurd.\n\nOntbreekt: {1}\n\n{2}\n\nHet spel blijft gepauzeerd, zodat je die eerst kunt toevoegen.</Text>
+      </GameDBLocalizedString>
     </LocalizedStrings>
   </GameDBStringTable>
 </Database>

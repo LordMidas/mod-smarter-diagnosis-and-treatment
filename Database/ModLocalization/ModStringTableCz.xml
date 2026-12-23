@@ -104,6 +104,14 @@
         <LocID>MOD_LMSDT_ICU_MOVED_WARD</LocID>
         <Text>Přesunut na lůžkové oddělení: {0}</Text>
       </GameDBLocalizedString>
+      <GameDBLocalizedString>
+        <LocID>MOD_LMSDT_NOTIF_WARD_EQUIPMENT</LocID>
+        <Text>Pokojům chybí vybavení</Text>
+      </GameDBLocalizedString>
+      <GameDBLocalizedString>
+        <LocID>MOD_LMSDT_NOTIF_WARD_EQUIPMENT_TEXT</LocID>
+        <Text>Smarter Diagnosis and Treatment vyžaduje v lůžkových pokojích více vybavení. Dokud ho nepřidáte, považují se tyto pokoje za nefunkční: nepřijímají nové pacienty a současní budou přesunuti nebo odvezeni.\n\nChybí: {1}\n\n{2}\n\nHra zůstane pozastavená, abyste ho mohli nejdřív přidat.</Text>
+      </GameDBLocalizedString>
     </LocalizedStrings>
   </GameDBStringTable>
 </Database>

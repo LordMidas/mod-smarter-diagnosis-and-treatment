@@ -104,6 +104,14 @@
         <LocID>MOD_LMSDT_ICU_MOVED_WARD</LocID>
         <Text>病棟へ移動しました:{0}</Text>
       </GameDBLocalizedString>
+      <GameDBLocalizedString>
+        <LocID>MOD_LMSDT_NOTIF_WARD_EQUIPMENT</LocID>
+        <Text>病棟の設備が不足しています</Text>
+      </GameDBLocalizedString>
+      <GameDBLocalizedString>
+        <LocID>MOD_LMSDT_NOTIF_WARD_EQUIPMENT_TEXT</LocID>
+        <Text>Smarter Diagnosis and Treatmentでは、病棟により多くの設備が必要です。追加するまで、以下の病棟は使用不可とみなされます。新しい入院患者を受け入れず、現在の患者は移動または他の病院へ移送されます。\n\n不足: {1}\n\n{2}\n\n先に設備を追加できるよう、ゲームは一時停止のままになります。</Text>
+      </GameDBLocalizedString>
     </LocalizedStrings>
   </GameDBStringTable>
 </Database>

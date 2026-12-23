@@ -104,6 +104,14 @@
         <LocID>MOD_LMSDT_ICU_MOVED_WARD</LocID>
         <Text>Flyttet til sengeafsnit: {0}</Text>
       </GameDBLocalizedString>
+      <GameDBLocalizedString>
+        <LocID>MOD_LMSDT_NOTIF_WARD_EQUIPMENT</LocID>
+        <Text>Sengeafsnit mangler udstyr</Text>
+      </GameDBLocalizedString>
+      <GameDBLocalizedString>
+        <LocID>MOD_LMSDT_NOTIF_WARD_EQUIPMENT_TEXT</LocID>
+        <Text>Smarter Diagnosis and Treatment kræver mere udstyr på sengeafsnit. Indtil du tilføjer det, regnes disse afsnit som defekte: ingen nye indlagte patienter, og de nuværende flyttes eller sendes væk.\n\nMangler: {1}\n\n{2}\n\nSpillet forbliver på pause, så du kan tilføje det først.</Text>
+      </GameDBLocalizedString>
     </LocalizedStrings>
   </GameDBStringTable>
 </Database>

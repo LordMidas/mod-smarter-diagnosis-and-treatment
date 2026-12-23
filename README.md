@@ -22,7 +22,7 @@ This mod makes the diagnosis and treatment aspects of the game more intelligent 
 ## Smarter Wards
 
 - **Nurse bedside exams.** Ward nurses do the simple exams of hospitalized patients at the bedside: blood pressure, temperature, pulse oximetry, heart monitoring, and blood, urine and stool samples. Doctors are free for the rest. The list of exams can be changed in the config file.
-- **Basic exams in the ward.** Exams that need no or only basic equipment take place in the patient's ward instead of a trip to the diagnostic unit. For this, regular wards and HDUs now need an **equipment cabinet, a CRP scanner and a hand sanitizer**. The built-in ward prefabs already include them. *Wards you built before installing the mod show missing equipment until you add these three items.*
+- **Basic exams in the ward.** Exams that need no or only basic equipment take place in the patient's ward instead of a trip to the diagnostic unit. For this, regular wards and HDUs now need an **equipment cabinet, a CRP scanner and a hand sanitizer**. The built-in ward prefabs already include them. *Wards you built before installing the mod count as broken until you add these three items: their department takes no inpatients, and current ones are moved or sent away. The mod lists these wards when you load the game and keeps it paused so you can add the items first.*
 
 ## Smarter Tooltips and Highlighting
 
@@ -65,7 +65,7 @@ Everything can be switched off or tuned in **ModSmarterDiagnosisAndTreatment.Con
 
 ## Smart Compatibility
 
-- Can be added to an existing save.
+- Can be added to an existing save. Add the new ward equipment before you unpause (see *Basic exams in the ward*).
 - Available in 20 languages.
 - Works with all DLCs, any combination of them, or none.
 - Works with Loupito75's Hospital Porters, Hospital Care Level Transfer, Hospital Fixes, Hospital EMS, Hospital Patient Life, Hospital Shift Handover, Hospital Flow Optimizer, Hospital Runtime Optimizer, Hospital Traffic Control, Hospital Always Lit, Hospital Radio and Hospital Mod Update Checker.

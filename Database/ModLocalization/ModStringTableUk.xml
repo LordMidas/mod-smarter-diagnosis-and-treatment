@@ -104,6 +104,14 @@
         <LocID>MOD_LMSDT_ICU_MOVED_WARD</LocID>
         <Text>Переведено до палати: {0}</Text>
       </GameDBLocalizedString>
+      <GameDBLocalizedString>
+        <LocID>MOD_LMSDT_NOTIF_WARD_EQUIPMENT</LocID>
+        <Text>У палатах бракує обладнання</Text>
+      </GameDBLocalizedString>
+      <GameDBLocalizedString>
+        <LocID>MOD_LMSDT_NOTIF_WARD_EQUIPMENT_TEXT</LocID>
+        <Text>Smarter Diagnosis and Treatment вимагає більше обладнання в палатах. Доки ви його не додасте, ці палати вважаються несправними: нові пацієнти не приймаються, а теперішніх переведуть або відправлять до іншої лікарні.\n\nБракує: {1}\n\n{2}\n\nГра залишиться на паузі, щоб ви могли спершу його додати.</Text>
+      </GameDBLocalizedString>
     </LocalizedStrings>
   </GameDBStringTable>
 </Database>

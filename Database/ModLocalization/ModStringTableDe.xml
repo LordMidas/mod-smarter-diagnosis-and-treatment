@@ -104,6 +104,14 @@
         <LocID>MOD_LMSDT_ICU_MOVED_WARD</LocID>
         <Text>Verlegt auf Station: {0}</Text>
       </GameDBLocalizedString>
+      <GameDBLocalizedString>
+        <LocID>MOD_LMSDT_NOTIF_WARD_EQUIPMENT</LocID>
+        <Text>Stationen fehlt Ausstattung</Text>
+      </GameDBLocalizedString>
+      <GameDBLocalizedString>
+        <LocID>MOD_LMSDT_NOTIF_WARD_EQUIPMENT_TEXT</LocID>
+        <Text>Smarter Diagnosis and Treatment verlangt mehr Ausstattung auf Stationen. Bis du sie ergänzt, gelten diese Stationen als defekt: Sie nehmen keine neuen Patienten auf, und die vorhandenen werden verlegt oder weggeschickt.\n\nEs fehlt: {1}\n\n{2}\n\nDas Spiel bleibt pausiert, damit du sie zuerst ergänzen kannst.</Text>
+      </GameDBLocalizedString>
     </LocalizedStrings>
   </GameDBStringTable>
 </Database>
