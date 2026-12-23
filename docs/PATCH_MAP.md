@@ -136,6 +136,12 @@ Listed exams of a hospitalized, living patient in the patient's current room are
 | `PrefabManager.FillInPrefabsForDirections` | `PrefabManager_FillInPrefabsForDirections` (`WardPrefabs.cs`) | Postfix: replaces the ward layouts that lack the ward's required exam equipment (`room_inpatient_ward_small/large.xml`, `room_high_priority_ward_small.xml`, `ASSET_PREFAB_HDU_TRM_SMALL/LARGE`) in `m_devPrefabs` with the mod's `Prefabs/lmsdt_*.xml` (saved in the vanilla orientation; a file of another size keeps vanilla), plus the three `generated_*` rotations, and raises `GameDBPrefabObject.Cost` by the cost difference (original cost remembered per entry). Per key, so the Infectious Diseases `_DID` entries follow and missing DLC keys are skipped. A file that fails to load keeps vanilla. Always patched |
 | `LopitalEntityFactory.InstantiateProcedureScript(string, ProcedureScriptPersistentData)` | `LopitalEntityFactory_InstantiateProcedureScript` | Prefix: a saved script name that is not a vanilla type but is in `HospitalMod.sm_modTypes` is created from there (mirrors the vanilla body), so saves with a reserved or running nurse exam load. Always patched |
 
+## Loading a save (`StuckEvents.cs`)
+
+| Vanilla method | Mod class | What the mod does |
+|---|---|---|
+| `GlobalScriptManager.Load` | `GlobalScriptManager_Load` | Postfix: removes crash, disaster and pandemic scripts with an empty `m_state` (an exception in `Activate`, which mod versions up to 1.0.2 caused) and sets their patients to `EVENT_FINISHED` |
+
 ## Config toggles
 
 Settings in `ModSmarterDiagnosisAndTreatment.Config.xml` (registry in `ModConfig.cs`) that switch patches off. "Prepare" means the patch class is not applied at all.
@@ -165,4 +171,4 @@ Settings in `ModSmarterDiagnosisAndTreatment.Config.xml` (registry in `ModConfig
 | `UiHighlights/*` | Early return in each highlight class's track/apply entry points (not in `Restore*`). The `HighlightPatches.cs` classes stay patched, since they also set `PatientPanelContext` for the tooltips |
 | `Tooltips/*` | Prepare: `TooltipExamination_UpdateData`, and the `TooltipDiagnosis` / `TooltipSymptom` patches |
 
-Always patched (vanilla fixes): the lab-room part of `BehaviorPatient_SelectNextProcedure`, both classes in `DoctorCallsPatient.cs`, `Behavior_GetInteractionPosition`. Also always patched: `LopitalEntityFactory_InstantiateProcedureScript`, so saves with nurse exams load with the feature off, and `PrefabManager_FillInPrefabsForDirections`, since the ward room types always require the exam equipment.
+Always patched (vanilla fixes): the lab-room part of `BehaviorPatient_SelectNextProcedure`, both classes in `DoctorCallsPatient.cs`, `Behavior_GetInteractionPosition`. Also always patched: `LopitalEntityFactory_InstantiateProcedureScript`, so saves with nurse exams load with the feature off, and `PrefabManager_FillInPrefabsForDirections`, since the ward room types always require the exam equipment. And `GlobalScriptManager_Load`, which repairs saves.

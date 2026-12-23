@@ -27,7 +27,7 @@ Project Hospital mod (Harmony 2, net35, Harmony ID `com.github.lordmidas.mod-sma
 - After adding or changing a setting, regenerate the shipped file with the `ph-new-mod` ConfigRegen tool, passing `-p:ConfigStubs=tools/ConfigStubs.cs`. Keep the stubs in sync with every mod type `ModConfig.cs` references (currently the `TreatmentThresholdLevel` enum).
 
 ## Patch map
-[docs/PATCH_MAP.md](docs/PATCH_MAP.md) lists every patch by feature section, with the config toggles at the end. Read the section you need before changing a patch, and update it with every patch change. Sections: diagnosis scoring, exam list and NPC exam choice, UI highlights and tooltips, wrong-diagnosis correction, critical treatment and ER observation, fast track, vanilla fixes, treatment threshold UI (ordered against Hospital Porters), treatment bundling (incl. receipt hand-over across the desk), exam bundling, keep undressed, ICU step-down (ordered against Hospital Care Level Transfer), nurse bedside exams.
+[docs/PATCH_MAP.md](docs/PATCH_MAP.md) lists every patch by feature section, with the config toggles at the end. Read the section you need before changing a patch, and update it with every patch change. Sections: diagnosis scoring, exam list and NPC exam choice, UI highlights and tooltips, wrong-diagnosis correction, critical treatment and ER observation, fast track, vanilla fixes, treatment threshold UI (ordered against Hospital Porters), treatment bundling (incl. receipt hand-over across the desk), exam bundling, keep undressed, ICU step-down (ordered against Hospital Care Level Transfer), nurse bedside exams, loading a save.
 
 ## Core helpers
 Mechanics are in the patch map; this is what each helper is for and what it stores.
