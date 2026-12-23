@@ -2,7 +2,7 @@
 
 Newest version first.
 
-## Unreleased
+## 1.0.3
 
 ### Fixes
 - **Accidents and disasters work again** with the Traumatology DLC. Creating an event's ambulance patients failed, so accidents brought no patients, disasters never completed, their time ran into negatives and no other event could start.
